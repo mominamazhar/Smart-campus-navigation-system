@@ -413,4 +413,3 @@ else:
     st.markdown('</div>', unsafe_allow_html=True)
 
 st.markdown('<div class="footer">CAMPUSPATH · SMART CAMPUS NAVIGATION SYSTEM · Built with Python & Streamlit</div>', unsafe_allow_html=True)
-
