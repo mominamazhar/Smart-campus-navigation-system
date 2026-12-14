@@ -94,3 +94,4 @@ CAMPUS_NODES = {
     "Main Gate":             {"x": 0, "y": 3, "type": "Entrance"},
     "Reception":             {"x": 2, "y": 3, "type": "Administration"},
     "Admin Block":           {"x": 4, "y": 4, "type": "Administration"},
+}
