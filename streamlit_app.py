@@ -45,10 +45,10 @@ html, body, [class*="css"] { font-family: 'DM Sans', sans-serif; }
     position: relative; overflow: hidden; margin-bottom: 1.4rem;
     box-shadow: 0 18px 45px rgba(16,36,58,.16);
 }
-.hero:after {
-    content: ""; position: absolute; width: 310px; height: 310px;
-    right: -75px; top: -130px; border: 1px solid rgba(255,255,255,.16);
-    border-radius: 50%; box-shadow: 0 0 0 35px rgba(255,255,255,.035), 0 0 0 75px rgba(255,255,255,.025);
+.hero {
+    background: linear-gradient(rgba(16,36,58,0.72), rgba(16,36,58,0.72)),
+    url('https://raw.githubusercontent.com/mominamazhar/Smart-campus-navigation-system/main/campus.jpg') center/cover no-repeat;
+    padding: 2.7rem 3rem; border-radius: 25px; color: white;
 }
 .eyebrow { color: #8FE0D6; font-size: .76rem; font-weight: 800; letter-spacing: .19em; text-transform: uppercase; }
 .hero h1 { color: white; font-family: Manrope, sans-serif; font-size: clamp(2.1rem, 4vw, 3.6rem); line-height: 1.08; margin: .7rem 0 .8rem; font-weight: 800; }
